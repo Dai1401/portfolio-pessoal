@@ -1,0 +1,9 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" fill="#1e293b"/>
+  <rect x="50" y="50" width="700" height="400" rx="8" fill="#0f172a" stroke="#3b82f6" stroke-width="4"/>
+  <text x="400" y="240" font-family="Arial" font-size="32" font-weight="bold" fill="#3b82f6" text-anchor="middle">PixelForge</text>
+  <text x="400" y="280" font-family="Arial" font-size="18" fill="#cbd5e1" text-anchor="middle">Landing Page Moderna</text>
+  <rect x="100" y="320" width="200" height="80" rx="4" fill="#334155"/>
+  <rect x="320" y="320" width="160" height="80" rx="4" fill="#334155"/>
+  <rect x="500" y="320" width="200" height="80" rx="4" fill="#334155"/>
+</svg>

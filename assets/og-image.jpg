@@ -1,0 +1,12 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="url(#bg-gradient)"/>
+  <text x="600" y="280" font-family="Arial" font-size="64" font-weight="bold" fill="white" text-anchor="middle">Seu Nome</text>
+  <text x="600" y="340" font-family="Arial" font-size="32" fill="#cbd5e1" text-anchor="middle">Desenvolvedor Web Full Stack</text>
+  <text x="600" y="400" font-family="Arial" font-size="24" fill="#94a3b8" text-anchor="middle">Confira meu portfólio de projetos</text>
+  <defs>
+    <linearGradient id="bg-gradient" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+</svg>
