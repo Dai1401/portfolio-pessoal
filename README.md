@@ -1,16 +1,35 @@
-# 💼 Portfólio Pessoal
+# 💖 Portfólio Pessoal - Daiane Rodrigues
 
-Portfólio pessoal moderno e responsivo com tema claro/escuro, construído com HTML5, CSS3 e JavaScript vanilla.
+<div align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/GitHub_Pages-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages"/>
+</div>
+
+<br/>
+
+## 📖 Sobre o Projeto
+
+Site portfólio pessoal desenvolvido com HTML, CSS e JavaScript vanilla, apresentando um design moderno e responsivo com tema dark personalizado em tons de azul petróleo e rosa.
+
+🔗 **Site ao vivo:** [dai1401.github.io/portfolio-pessoal](https://dai1401.github.io/portfolio-pessoal/)
 
 ## ✨ Características
 
-- 🌓 **Tema Claro/Escuro** - Alternância suave entre temas com preferência salva
-- 📱 **100% Responsivo** - Design adaptável para todos os dispositivos
-- 🎨 **Design Moderno** - Interface limpa e profissional
-- ⚡ **Performance Otimizada** - Carregamento rápido, código otimizado
-- 🎯 **Animações Suaves** - Transições e efeitos visuais elegantes
-- 🔍 **SEO Otimizado** - Meta tags completas para melhor indexação
-- ♿ **Acessível** - Segue boas práticas de acessibilidade web
+- 🎨 **Design Moderno**: Interface limpa com cores personalizadas (azul petróleo #0a1f2e + rosa #ff1493)
+- 🌓 **Tema Dark/Light**: Alternância entre temas com persistência no localStorage
+- ✨ **Animações Suaves**: Pontos flutuantes com efeito twinkle no fundo
+- 📱 **Totalmente Responsivo**: Adaptado para desktop, tablet e mobile
+- 🎯 **Performance Otimizada**: CSS e JavaScript minificados
+- ♿ **Acessibilidade**: Marcação semântica e suporte a leitores de tela
+
+## 🛠️ Tecnologias Utilizadas
+
+- **HTML5**: Estrutura semântica
+- **CSS3**: Estilização avançada com custom properties e animações
+- **JavaScript ES6+**: Funcionalidades interativas
+- **GitHub Pages**: Hospedagem gratuita
 
 ## 📂 Estrutura do Projeto
 
@@ -48,36 +67,48 @@ portfolio-pessoal/
 
 ## 🚀 Seções
 
-1. **Hero** - Apresentação inicial com foto e links sociais
-2. **Sobre** - Descrição pessoal e estatísticas
-3. **Skills** - Tecnologias e ferramentas organizadas por categoria
-4. **Projetos** - Galeria de projetos com filtros interativos
-5. **Experiência** - Timeline de experiências profissionais e educação
-6. **Contato** - Formulário de contato com validação
+1. **Hero**: Apresentação inicial com foto e links sociais
+2. **Sobre**: Informações pessoais e estatísticas
+3. **Skills**: Tecnologias e ferramentas que domino
+4. **Projetos**: Galeria de projetos com filtros interativos
+5. **Experiência**: Timeline de experiências e educação
+6. **Contato**: Formulário funcional e informações de contato
 
-## 🛠️ Tecnologias Utilizadas
+## 🎨 Paleta de Cores
 
-- **HTML5** - Estrutura semântica
-- **CSS3** - Estilização avançada
-  - Custom Properties (variáveis CSS)
-  - CSS Grid & Flexbox
-  - Animações e transições
-  - Media queries para responsividade
-- **JavaScript (ES6+)** - Interatividade
-  - Alternância de tema
-  - Navegação mobile
-  - Filtros de projetos
-  - Validação de formulário
-  - Animações no scroll (Intersection Observer)
-  - Smooth scroll
+```css
+/* Tema Dark */
+--accent: #ff1493;          /* Rosa (Hot Pink) */
+--bg-primary: #0a1f2e;      /* Azul Petróleo Escuro */
+--bg-secondary: #0d2939;    /* Azul Petróleo Médio */
+--bg-card: #10334a;         /* Azul Petróleo Claro */
+--text-primary: #ffffff;    /* Branco */
+```
+
+## 📱 Responsividade
+
+Breakpoints configurados:
+- **Desktop**: > 1024px
+- **Tablet**: 768px - 1024px
+- **Mobile**: < 768px
 
 ## 📋 Como Usar
 
-### Opção 1: Abrir Localmente
+### Visualizar Localmente
 
-1. Clone ou baixe este repositório
-2. Abra o arquivo `index.html` em seu navegador
-3. Pronto! O site está funcionando
+1. Clone o repositório:
+```bash
+git clone https://github.com/Dai1401/portfolio-pessoal.git
+```
+
+2. Abra o arquivo `index.html` no navegador
+
+### Personalizar
+
+1. Edite as informações pessoais no `index.html`
+2. Ajuste as cores no arquivo `css/styles.css` (variáveis CSS no `:root`)
+3. Adicione seus próprios projetos substituindo o conteúdo da seção projects
+4. Substitua a foto de perfil em `assets/profile.jpg`
 
 ### Opção 2: Hospedar Online
 
@@ -177,7 +208,24 @@ O site é totalmente responsivo com breakpoints em:
 
 Este projeto é de código aberto. Sinta-se livre para usar como base para seu próprio portfólio!
 
-## 🤝 Contribuições
+## 👩‍💻 Autora
+
+**Daiane Rodrigues**
+
+- 🌐 Portfolio: [dai1401.github.io/portfolio-pessoal](https://dai1401.github.io/portfolio-pessoal/)
+- 💼 LinkedIn: [daiane-r-373952163](https://www.linkedin.com/in/daiane-r-373952163/)
+- 📧 Email: dai_1123@hotmail.com
+- 🐙 GitHub: [@Dai1401](https://github.com/Dai1401)
+
+---
+
+<div align="center">
+  <b>✨ Desenvolvido com 💕 por Daiane Rodrigues ✨</b>
+  
+  <br/><br/>
+  
+  ⭐ Se você gostou deste projeto, deixe uma estrela!
+</div>
 
 Sugestões e melhorias são bem-vindas! Sinta-se à vontade para abrir issues ou pull requests.
 
